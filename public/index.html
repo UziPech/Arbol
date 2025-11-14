@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Indexación de Libros - ABB</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Sistema de Indexación de Libros</h1>
+            <p class="subtitle">Árbol de Búsqueda Binaria (ABB)</p>
+        </header>
+
+        <!-- Sección: Insertar Libro -->
+        <section class="card">
+            <h2>➕ Insertar Nuevo Libro</h2>
+            <form id="formInsertar">
+                <div class="form-group">
+                    <label for="inputId">ID del Libro:</label>
+                    <input 
+                        type="number" 
+                        id="inputId" 
+                        placeholder="Ej: 100" 
+                        required
+                        min="1"
+                    >
+                </div>
+                <div class="form-group">
+                    <label for="inputTitulo">Título del Libro:</label>
+                    <input 
+                        type="text" 
+                        id="inputTitulo" 
+                        placeholder="Ej: Cien Años de Soledad" 
+                        required
+                    >
+                </div>
+                <button type="submit" class="btn btn-primary">Insertar Libro</button>
+            </form>
+        </section>
+
+        <!-- Sección: Buscar Libro -->
+        <section class="card">
+            <h2>🔍 Buscar Libro por ID</h2>
+            <div class="search-container">
+                <input 
+                    type="number" 
+                    id="inputBuscarId" 
+                    placeholder="Ingrese el ID del libro"
+                    min="1"
+                >
+                <button id="btnBuscar" class="btn btn-secondary">Buscar</button>
+            </div>
+        </section>
+
+        <!-- Sección: Reportes -->
+        <section class="card">
+            <h2>📊 Reportes del Árbol</h2>
+            <div class="button-group">
+                <button id="btnInorden" class="btn btn-success">
+                    📋 Listado Ordenado (Inorden)
+                </button>
+                <button id="btnPreorden" class="btn btn-info">
+                    🌳 Listado Jerárquico (Preorden)
+                </button>
+            </div>
+        </section>
+
+        <!-- Área de Resultados -->
+        <section class="card results-section">
+            <h2>📄 Resultados</h2>
+            <div id="resultados" class="resultados">
+                <p class="empty-state">Los resultados aparecerán aquí...</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
